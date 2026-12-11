@@ -1,0 +1,4 @@
+// Both targets use the same identifier prefix and App Group.
+// If taken, set a unique identifier before first distribution.
+SIPS_BUNDLE_ID = com.longzhu.littlesips
+SIPS_APP_GROUP = group.$(SIPS_BUNDLE_ID)
